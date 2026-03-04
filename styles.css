@@ -65,7 +65,7 @@ tr:first-child td, tr:first-child th {
 
 /* Encabezados */
 table tr:first-child td {
-    background: linear-gradient(180deg,#4CAF50,#3A9B4A);
+    background: linear-gradient(180deg,#984caf,#2f187a);
     color: white;
 }
 
@@ -83,4 +83,46 @@ tr:hover {
     table { width: 100%; font-size: 14px; }
     th, td { padding: 8px; }
     p { margin-left: 1rem; margin-right: 1rem; }
+}
+
+/* Estilos para imágenes: marco, sombra y efecto hover */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
+    border-radius: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    transition: transform .18s ease, box-shadow .18s ease;
+    background: #fff;
+    /* un borde blanco para simular marco de foto */
+    border: 6px solid #909090;
+}
+
+/* Variante ligera de marco: usar class="frame" en la etiqueta <img> */
+img.frame {
+    border-color: #e8eef6;
+    padding: 4px;
+}
+
+img:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+}
+
+/* Estilos para figure y figcaption si se usan */
+figure {
+    margin: 0.8rem auto;
+    max-width: 90%;
+}
+
+figcaption {
+    font-size: 14px;
+    color: #666;
+    text-align: center;
+    margin-top: 6px;
+}
+
+@media (max-width: 600px) {
+    img { border-radius: 6px; }
 }
