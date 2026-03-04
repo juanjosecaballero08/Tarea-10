@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    color: #333;
+    font-size: 65px;
+    text-align: center;
+}
+
+h2 {
+    color: #555;
+    text-align: center;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #393939;
+
+    text-align: justify;
+    margin-right: 4cm;
+    margin-left: 4cm;
+    line-height: 1.8;
+}
+
+a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+ul {
+    margin-left: 400px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Estilos para mejorar la apariencia de tablas */
+table {
+    border-collapse: collapse;
+    width: 90%;
+    margin: 1rem auto;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+th, td {
+    padding: 10px 12px;
+    text-align: center;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+tr:first-child td, tr:first-child th {
+    font-weight: bold;
+}
+
+/* Encabezados */
+table tr:first-child td {
+    background: linear-gradient(180deg,#4CAF50,#3A9B4A);
+    color: white;
+}
+
+/* Filas alternas y hover */
+tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+tr:hover {
+    background: #f1f7fb;
+}
+
+/* Hacer la tabla más legible en pantallas pequeñas */
+@media (max-width: 600px) {
+    table { width: 100%; font-size: 14px; }
+    th, td { padding: 8px; }
+    p { margin-left: 1rem; margin-right: 1rem; }
+}
